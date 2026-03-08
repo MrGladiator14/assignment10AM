@@ -1,0 +1,35 @@
+# Coding Question: group_anagrams function
+
+def group_anagrams(words: list[str]) -> dict[str, list[str]]:
+    from collections import defaultdict
+    
+    groups = defaultdict(list)
+    for word in words:
+        signature = ''.join(sorted(word))
+        groups[signature].append(word)
+    
+    return dict(groups)
+
+# Example usage:
+# result = group_anagrams(['eat', 'tea', 'tan', 'ate', 'nat', 'bat'])
+# print(result)
+# Expected output: {'aet': ['eat', 'tea', 'ate'], 'ant': ['tan', 'nat'], 'abt': ['bat']}
+
+# Q3: Debug/Analyze - Fixed char_freq function
+
+def char_freq(text):
+    freq = {}
+    for char in text:
+        # Bug 1 fix: Initialize count if char not seen before
+        if char not in freq:
+            freq[char] = 0
+        freq[char] += 1
+    
+    # Bug 2 fix: Return (key, count) pairs instead of just keys
+    sorted_freq = sorted(freq.items(), key=lambda x: x[1], reverse=True)
+    return sorted_freq
+
+# Example usage:
+# result = char_freq("hello")
+# print(result)
+# Expected output: [('l', 2), ('h', 1), ('e', 1), ('o', 1)]

@@ -1,0 +1,40 @@
+bryson@bryson-Nitro-15:~/dev/week-2/day-10/assignment10AM/partA$ python product_catalog.py 
+=== PRODUCT CATALOG SYSTEM ===
+
+1. Products with 'portable' tag:
+  ELEC001: Laptop Pro 15 - 45000.0
+  ELEC002: Smartphone X12 - 28000.0
+  ELEC004: Smart Watch Ultra - 18000.0
+  ELEC005: Tablet Pro 11 - 32000.0
+
+2. Out of stock products:
+  ELEC002: Smartphone X12 (Stock: 0)
+  CLOT002: Cotton T-Shirt (Stock: 0)
+  BOOK002: Data Science Handbook (Stock: 0)
+  FOOD002: Premium Coffee Beans (Stock: 0)
+
+3. Products in price range 1000-5000:
+  ELEC003: Wireless Headphones - 3500.0
+  CLOT001: Denim Jacket - 2500.0
+  CLOT003: Running Shoes - 3200.0
+  CLOT004: Winter Coat - 4500.0
+  BOOK001: Python Programming Guide - 1200.0
+  BOOK002: Data Science Handbook - 1800.0
+  FOOD002: Premium Coffee Beans - 1200.0
+
+4. Category Summary:
+  electronics: {'count': 5, 'avg_price': 25300.0, 'avg_rating': 4.22}
+  clothing: {'count': 4, 'avg_price': 2750.0, 'avg_rating': 4.12}
+  books: {'count': 3, 'avg_price': 1300.0, 'avg_rating': 4.37}
+  food: {'count': 3, 'avg_price': 800.0, 'avg_rating': 4.6}
+
+5. Electronics with 10% discount:
+  ELEC001: Laptop Pro 15 - 45000.0 -> 40500.0
+  ELEC002: Smartphone X12 - 28000.0 -> 25200.0
+  ELEC003: Wireless Headphones - 3500.0 -> 3150.0
+  ELEC004: Smart Watch Ultra - 18000.0 -> 16200.0
+  ELEC005: Tablet Pro 11 - 32000.0 -> 28800.0
+
+6. Merge catalogs example:
+  Merged catalog has 3 products
+  ELEC001 (conflict): Conflict Laptop - 42000

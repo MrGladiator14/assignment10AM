@@ -1,0 +1,9 @@
+Act as an expert Python developer. Write a function that merges two dictionaries of student grades from different semesters. Use defaultdict and dict comprehension to return:
+
+Combined GPA
+
+Grade trend (improving, declining, or stable)
+
+Subjects common to both semesters
+
+Provide only the code and a brief explanation.

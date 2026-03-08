@@ -1,0 +1,21 @@
+bryson@bryson-Nitro-15:~/dev/week-2/day-10/assignment10AM$ python log_analyzer.py 
+Log Analysis Summary:
+Total entries: 20
+Error rate: 40.0%
+
+Top error messages:
+  Connection timeout: 1
+  Query failed: 1
+  Invalid request format: 1
+
+Busiest module: auth
+
+Log level distribution:
+  INFO: 8
+  ERROR: 8
+  WARNING: 4
+
+Module activity:
+  auth: 7
+  database: 6
+  api: 7

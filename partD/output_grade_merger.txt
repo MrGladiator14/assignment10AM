@@ -1,0 +1,2 @@
+bryson@bryson-Nitro-15:~/dev/week-2/day-10/assignment10AM$ python grade_merger.py 
+{'combined_gpa': 3.55, 'grade_trend': 'stable', 'common_subjects': ['Math', 'Physics']}
